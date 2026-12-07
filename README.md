@@ -23,6 +23,10 @@ Configuration is supplied through environment variables — see `astro/.env.exam
 
 Vercel builds production from `main`. To ship a change, merge its PR into `main`; each PR also gets a Vercel preview deploy for checking beforehand. Avoid Vercel's "Promote to Production" on a preview build — the change won't be on `main`, so the next deploy from `main` will drop it.
 
+## Submission template
+
+`/submission_template.tex` is served by `astro/src/pages/submission_template.tex.ts` from the copy versioned at `astro/src/documents/submission_template.tex`. To publish a new version, replace that file and merge the PR; the public URL and the links on the Submit and Instructions pages don't change. The route sends it as UTF-8 text with an inline disposition so it opens in the browser rather than downloading. The submission-instructions and recording-best-practices PDFs still live in WordPress and are proxied by `astro/src/lib/mediaAlias.ts`.
+
 ## Standalone pages
 
 Self-contained HTML files in `astro/public/` are served as-is at the site root, outside the Astro layouts and the sitemap.
