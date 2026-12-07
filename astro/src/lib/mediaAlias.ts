@@ -6,6 +6,9 @@
  * artifact and makes for an ugly link. Each alias route below pins one upload
  * to a pretty path and proxies the bytes, so the tidy URL is what stays in the
  * address bar.
+ *
+ * The LaTeX submission template is the exception: it's versioned in this repo and
+ * served by `pages/submission_template.tex.ts` instead.
  */
 
 interface AliasOptions {
